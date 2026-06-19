@@ -1,0 +1,29 @@
+{
+  "gradcam": [
+    {
+      "true_class": "Non Demented",
+      "pred_class": "Very Mild Demented",
+      "top_region": "Prefrontal Cortex",
+      "confidence": 0.30773571133613586
+    },
+    {
+      "true_class": "Very Mild Demented",
+      "pred_class": "Very Mild Demented",
+      "top_region": "Cerebellum",
+      "confidence": 0.3157801330089569
+    },
+    {
+      "true_class": "Mild Demented",
+      "pred_class": "Very Mild Demented",
+      "top_region": "Prefrontal Cortex",
+      "confidence": 0.31505435705184937
+    },
+    {
+      "true_class": "Moderate Demented",
+      "pred_class": "Very Mild Demented",
+      "top_region": "Cerebellum",
+      "confidence": 0.3210279941558838
+    }
+  ],
+  "shap_available": true
+}

@@ -1,0 +1,247 @@
+{
+  "novelty": 5,
+  "name": "Continuous Twin Fidelity Monitoring",
+  "mean_trs": 0.9879433333333333,
+  "records": [
+    {
+      "patient_id": "P01",
+      "timepoint": 0,
+      "structural_similarity": 0.9961,
+      "feature_drift": 0.9754,
+      "graph_drift": 1.0,
+      "twin_reliability_score": 0.9911
+    },
+    {
+      "patient_id": "P01",
+      "timepoint": 1,
+      "structural_similarity": 0.9938,
+      "feature_drift": 0.968,
+      "graph_drift": 1.0,
+      "twin_reliability_score": 0.9879
+    },
+    {
+      "patient_id": "P01",
+      "timepoint": 2,
+      "structural_similarity": 0.9947,
+      "feature_drift": 0.9759,
+      "graph_drift": 1.0,
+      "twin_reliability_score": 0.9906
+    },
+    {
+      "patient_id": "P01",
+      "timepoint": 3,
+      "structural_similarity": 0.9891,
+      "feature_drift": 0.9661,
+      "graph_drift": 1.0,
+      "twin_reliability_score": 0.9855
+    },
+    {
+      "patient_id": "P01",
+      "timepoint": 4,
+      "structural_similarity": 0.9944,
+      "feature_drift": 0.9791,
+      "graph_drift": 1.0,
+      "twin_reliability_score": 0.9915
+    },
+    {
+      "patient_id": "P01",
+      "timepoint": 5,
+      "structural_similarity": 0.9939,
+      "feature_drift": 0.979,
+      "graph_drift": 1.0,
+      "twin_reliability_score": 0.9913
+    },
+    {
+      "patient_id": "P02",
+      "timepoint": 0,
+      "structural_similarity": 0.9949,
+      "feature_drift": 0.9749,
+      "graph_drift": 1.0,
+      "twin_reliability_score": 0.9904
+    },
+    {
+      "patient_id": "P02",
+      "timepoint": 1,
+      "structural_similarity": 0.9876,
+      "feature_drift": 0.9614,
+      "graph_drift": 1.0,
+      "twin_reliability_score": 0.9835
+    },
+    {
+      "patient_id": "P02",
+      "timepoint": 2,
+      "structural_similarity": 0.996,
+      "feature_drift": 0.9787,
+      "graph_drift": 1.0,
+      "twin_reliability_score": 0.992
+    },
+    {
+      "patient_id": "P02",
+      "timepoint": 3,
+      "structural_similarity": 0.9963,
+      "feature_drift": 0.981,
+      "graph_drift": 1.0,
+      "twin_reliability_score": 0.9928
+    },
+    {
+      "patient_id": "P02",
+      "timepoint": 4,
+      "structural_similarity": 0.9927,
+      "feature_drift": 0.9753,
+      "graph_drift": 1.0,
+      "twin_reliability_score": 0.9897
+    },
+    {
+      "patient_id": "P02",
+      "timepoint": 5,
+      "structural_similarity": 0.9852,
+      "feature_drift": 0.9656,
+      "graph_drift": 1.0,
+      "twin_reliability_score": 0.9838
+    },
+    {
+      "patient_id": "P03",
+      "timepoint": 0,
+      "structural_similarity": 0.9903,
+      "feature_drift": 0.967,
+      "graph_drift": 1.0,
+      "twin_reliability_score": 0.9862
+    },
+    {
+      "patient_id": "P03",
+      "timepoint": 1,
+      "structural_similarity": 0.9917,
+      "feature_drift": 0.9701,
+      "graph_drift": 1.0,
+      "twin_reliability_score": 0.9877
+    },
+    {
+      "patient_id": "P03",
+      "timepoint": 2,
+      "structural_similarity": 0.992,
+      "feature_drift": 0.972,
+      "graph_drift": 1.0,
+      "twin_reliability_score": 0.9884
+    },
+    {
+      "patient_id": "P03",
+      "timepoint": 3,
+      "structural_similarity": 0.9935,
+      "feature_drift": 0.9752,
+      "graph_drift": 1.0,
+      "twin_reliability_score": 0.9899
+    },
+    {
+      "patient_id": "P03",
+      "timepoint": 4,
+      "structural_similarity": 0.9907,
+      "feature_drift": 0.9715,
+      "graph_drift": 1.0,
+      "twin_reliability_score": 0.9877
+    },
+    {
+      "patient_id": "P03",
+      "timepoint": 5,
+      "structural_similarity": 0.9836,
+      "feature_drift": 0.9672,
+      "graph_drift": 1.0,
+      "twin_reliability_score": 0.9836
+    },
+    {
+      "patient_id": "P04",
+      "timepoint": 0,
+      "structural_similarity": 0.9954,
+      "feature_drift": 0.9762,
+      "graph_drift": 1.0,
+      "twin_reliability_score": 0.991
+    },
+    {
+      "patient_id": "P04",
+      "timepoint": 1,
+      "structural_similarity": 0.9961,
+      "feature_drift": 0.9792,
+      "graph_drift": 1.0,
+      "twin_reliability_score": 0.9922
+    },
+    {
+      "patient_id": "P04",
+      "timepoint": 2,
+      "structural_similarity": 0.9819,
+      "feature_drift": 0.9564,
+      "graph_drift": 1.0,
+      "twin_reliability_score": 0.9797
+    },
+    {
+      "patient_id": "P04",
+      "timepoint": 3,
+      "structural_similarity": 0.996,
+      "feature_drift": 0.9798,
+      "graph_drift": 1.0,
+      "twin_reliability_score": 0.9924
+    },
+    {
+      "patient_id": "P04",
+      "timepoint": 4,
+      "structural_similarity": 0.9833,
+      "feature_drift": 0.9627,
+      "graph_drift": 1.0,
+      "twin_reliability_score": 0.9821
+    },
+    {
+      "patient_id": "P04",
+      "timepoint": 5,
+      "structural_similarity": 0.9842,
+      "feature_drift": 0.9681,
+      "graph_drift": 1.0,
+      "twin_reliability_score": 0.9841
+    },
+    {
+      "patient_id": "P05",
+      "timepoint": 0,
+      "structural_similarity": 0.9941,
+      "feature_drift": 0.9747,
+      "graph_drift": 1.0,
+      "twin_reliability_score": 0.99
+    },
+    {
+      "patient_id": "P05",
+      "timepoint": 1,
+      "structural_similarity": 0.9888,
+      "feature_drift": 0.9652,
+      "graph_drift": 1.0,
+      "twin_reliability_score": 0.9851
+    },
+    {
+      "patient_id": "P05",
+      "timepoint": 2,
+      "structural_similarity": 0.9854,
+      "feature_drift": 0.9587,
+      "graph_drift": 1.0,
+      "twin_reliability_score": 0.9818
+    },
+    {
+      "patient_id": "P05",
+      "timepoint": 3,
+      "structural_similarity": 0.9933,
+      "feature_drift": 0.9747,
+      "graph_drift": 1.0,
+      "twin_reliability_score": 0.9897
+    },
+    {
+      "patient_id": "P05",
+      "timepoint": 4,
+      "structural_similarity": 0.9863,
+      "feature_drift": 0.9654,
+      "graph_drift": 1.0,
+      "twin_reliability_score": 0.9841
+    },
+    {
+      "patient_id": "P05",
+      "timepoint": 5,
+      "structural_similarity": 0.9954,
+      "feature_drift": 0.9812,
+      "graph_drift": 1.0,
+      "twin_reliability_score": 0.9925
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+[
+  {
+    "patient_idx": 0,
+    "true_class": "Mild Demented",
+    "predicted_class": "Mild Demented",
+    "treatment": "Treatment A: Cholinesterase Inhibitor",
+    "expected_improv": 0.25,
+    "uncertainty": 0.0539,
+    "confidence": 0.8326,
+    "suppressed": false,
+    "recommendation": "RECOMMEND (Conf=0.83)"
+  },
+  {
+    "patient_idx": 0,
+    "true_class": "Mild Demented",
+    "predicted_class": "Mild Demented",
+    "treatment": "Treatment B: NMDA Antagonist",
+    "expected_improv": 0.2,
+    "uncertainty": 0.0539,
+    "confidence": 0.8704,
+    "suppressed": false,
+    "recommendation": "RECOMMEND (Conf=0.87)"
+  },
+  {
+    "patient_idx": 0,
+    "true_class": "Mild Demented",
+    "predicted_class": "Mild Demented",
+    "treatment": "Treatment C: Amyloid-\u03b2 Immunotherapy",
+    "expected_improv": 0.28,
+    "uncertainty": 0.0539,
+    "confidence": 0.738,
+    "suppressed": false,
+    "recommendation": "RECOMMEND (Conf=0.74)"
+  },
+  {
+    "patient_idx": 1,
+    "true_class": "Mild Demented",
+    "predicted_class": "Mild Demented",
+    "treatment": "Treatment A: Cholinesterase Inhibitor",
+    "expected_improv": 0.25,
+    "uncertainty": 0.085,
+    "confidence": 0.8052,
+    "suppressed": false,
+    "recommendation": "RECOMMEND (Conf=0.81)"
+  },
+  {
+    "patient_idx": 1,
+    "true_class": "Mild Demented",
+    "predicted_class": "Mild Demented",
+    "treatment": "Treatment B: NMDA Antagonist",
+    "expected_improv": 0.2,
+    "uncertainty": 0.085,
+    "confidence": 0.8418,
+    "suppressed": false,
+    "recommendation": "RECOMMEND (Conf=0.84)"
+  },
+  {
+    "patient_idx": 1,
+    "true_class": "Mild Demented",
+    "predicted_class": "Mild Demented",
+    "treatment": "Treatment C: Amyloid-\u03b2 Immunotherapy",
+    "expected_improv": 0.28,
+    "uncertainty": 0.085,
+    "confidence": 0.7137,
+    "suppressed": false,
+    "recommendation": "RECOMMEND (Conf=0.71)"
+  },
+  {
+    "patient_idx": 2,
+    "true_class": "Very Mild Demented",
+    "predicted_class": "Very Mild Demented",
+    "treatment": "Treatment A: Cholinesterase Inhibitor",
+    "expected_improv": 0.15,
+    "uncertainty": 0.0794,
+    "confidence": 0.8101,
+    "suppressed": false,
+    "recommendation": "RECOMMEND (Conf=0.81)"
+  },
+  {
+    "patient_idx": 2,
+    "true_class": "Very Mild Demented",
+    "predicted_class": "Very Mild Demented",
+    "treatment": "Treatment B: NMDA Antagonist",
+    "expected_improv": 0.1,
+    "uncertainty": 0.0794,
+    "confidence": 0.8469,
+    "suppressed": false,
+    "recommendation": "RECOMMEND (Conf=0.85)"
+  },
+  {
+    "patient_idx": 2,
+    "true_class": "Very Mild Demented",
+    "predicted_class": "Very Mild Demented",
+    "treatment": "Treatment C: Amyloid-\u03b2 Immunotherapy",
+    "expected_improv": 0.35,
+    "uncertainty": 0.0794,
+    "confidence": 0.7181,
+    "suppressed": false,
+    "recommendation": "RECOMMEND (Conf=0.72)"
+  },
+  {
+    "patient_idx": 3,
+    "true_class": "Non Demented",
+    "predicted_class": "Very Mild Demented",
+    "treatment": "Treatment A: Cholinesterase Inhibitor",
+    "expected_improv": 0.15,
+    "uncertainty": 0.0556,
+    "confidence": 0.8311,
+    "suppressed": false,
+    "recommendation": "RECOMMEND (Conf=0.83)"
+  },
+  {
+    "patient_idx": 3,
+    "true_class": "Non Demented",
+    "predicted_class": "Very Mild Demented",
+    "treatment": "Treatment B: NMDA Antagonist",
+    "expected_improv": 0.1,
+    "uncertainty": 0.0556,
+    "confidence": 0.8689,
+    "suppressed": false,
+    "recommendation": "RECOMMEND (Conf=0.87)"
+  },
+  {
+    "patient_idx": 3,
+    "true_class": "Non Demented",
+    "predicted_class": "Very Mild Demented",
+    "treatment": "Treatment C: Amyloid-\u03b2 Immunotherapy",
+    "expected_improv": 0.35,
+    "uncertainty": 0.0556,
+    "confidence": 0.7366,
+    "suppressed": false,
+    "recommendation": "RECOMMEND (Conf=0.74)"
+  },
+  {
+    "patient_idx": 4,
+    "true_class": "Non Demented",
+    "predicted_class": "Non Demented",
+    "treatment": "Treatment A: Cholinesterase Inhibitor",
+    "expected_improv": 0.02,
+    "uncertainty": 0.0614,
+    "confidence": 0.826,
+    "suppressed": false,
+    "recommendation": "RECOMMEND (Conf=0.83)"
+  },
+  {
+    "patient_idx": 4,
+    "true_class": "Non Demented",
+    "predicted_class": "Non Demented",
+    "treatment": "Treatment B: NMDA Antagonist",
+    "expected_improv": 0.01,
+    "uncertainty": 0.0614,
+    "confidence": 0.8635,
+    "suppressed": false,
+    "recommendation": "RECOMMEND (Conf=0.86)"
+  },
+  {
+    "patient_idx": 4,
+    "true_class": "Non Demented",
+    "predicted_class": "Non Demented",
+    "treatment": "Treatment C: Amyloid-\u03b2 Immunotherapy",
+    "expected_improv": 0.05,
+    "uncertainty": 0.0614,
+    "confidence": 0.7321,
+    "suppressed": false,
+    "recommendation": "RECOMMEND (Conf=0.73)"
+  }
+]

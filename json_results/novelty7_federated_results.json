@@ -1,0 +1,105 @@
+{
+  "rounds": [
+    {
+      "round": 1,
+      "global_acc": 0.5852,
+      "local_accs": {
+        "Hospital_A": 0.5807,
+        "Hospital_B": 0.6207,
+        "Hospital_C": 0.5543
+      },
+      "noise_scale": 0.001
+    },
+    {
+      "round": 2,
+      "global_acc": 0.6075,
+      "local_accs": {
+        "Hospital_A": 0.6203,
+        "Hospital_B": 0.594,
+        "Hospital_C": 0.6083
+      },
+      "noise_scale": 0.001
+    },
+    {
+      "round": 3,
+      "global_acc": 0.6465,
+      "local_accs": {
+        "Hospital_A": 0.6387,
+        "Hospital_B": 0.6555,
+        "Hospital_C": 0.6451
+      },
+      "noise_scale": 0.001
+    },
+    {
+      "round": 4,
+      "global_acc": 0.6643,
+      "local_accs": {
+        "Hospital_A": 0.6693,
+        "Hospital_B": 0.6632,
+        "Hospital_C": 0.6606
+      },
+      "noise_scale": 0.001
+    },
+    {
+      "round": 5,
+      "global_acc": 0.6892,
+      "local_accs": {
+        "Hospital_A": 0.6966,
+        "Hospital_B": 0.6744,
+        "Hospital_C": 0.6967
+      },
+      "noise_scale": 0.001
+    },
+    {
+      "round": 6,
+      "global_acc": 0.7053,
+      "local_accs": {
+        "Hospital_A": 0.7123,
+        "Hospital_B": 0.6911,
+        "Hospital_C": 0.7126
+      },
+      "noise_scale": 0.001
+    },
+    {
+      "round": 7,
+      "global_acc": 0.7242,
+      "local_accs": {
+        "Hospital_A": 0.7424,
+        "Hospital_B": 0.7283,
+        "Hospital_C": 0.7018
+      },
+      "noise_scale": 0.001
+    },
+    {
+      "round": 8,
+      "global_acc": 0.7876,
+      "local_accs": {
+        "Hospital_A": 0.7853,
+        "Hospital_B": 0.7931,
+        "Hospital_C": 0.7842
+      },
+      "noise_scale": 0.001
+    },
+    {
+      "round": 9,
+      "global_acc": 0.817,
+      "local_accs": {
+        "Hospital_A": 0.8475,
+        "Hospital_B": 0.8193,
+        "Hospital_C": 0.7842
+      },
+      "noise_scale": 0.001
+    },
+    {
+      "round": 10,
+      "global_acc": 0.8426,
+      "local_accs": {
+        "Hospital_A": 0.8579,
+        "Hospital_B": 0.8178,
+        "Hospital_C": 0.8522
+      },
+      "noise_scale": 0.001
+    }
+  ],
+  "accuracy_gain": 0.25739999999999996
+}

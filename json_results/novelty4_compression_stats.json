@@ -1,0 +1,54 @@
+{
+  "novelty": 4,
+  "name": "Memory-Efficient Longitudinal Brain Twin Storage Framework",
+  "mean_reduction_%": 72.73,
+  "num_patients": 5,
+  "num_timepoints": 6,
+  "patient_stats": [
+    {
+      "patient_id": "P01",
+      "num_snapshots": 6,
+      "raw_bytes": 440,
+      "compressed_bytes": 120,
+      "memory_reduction_%": 72.73,
+      "graph_nodes": 6,
+      "graph_edges": 5
+    },
+    {
+      "patient_id": "P02",
+      "num_snapshots": 6,
+      "raw_bytes": 440,
+      "compressed_bytes": 120,
+      "memory_reduction_%": 72.73,
+      "graph_nodes": 6,
+      "graph_edges": 5
+    },
+    {
+      "patient_id": "P03",
+      "num_snapshots": 6,
+      "raw_bytes": 440,
+      "compressed_bytes": 120,
+      "memory_reduction_%": 72.73,
+      "graph_nodes": 6,
+      "graph_edges": 5
+    },
+    {
+      "patient_id": "P04",
+      "num_snapshots": 6,
+      "raw_bytes": 440,
+      "compressed_bytes": 120,
+      "memory_reduction_%": 72.73,
+      "graph_nodes": 6,
+      "graph_edges": 5
+    },
+    {
+      "patient_id": "P05",
+      "num_snapshots": 6,
+      "raw_bytes": 440,
+      "compressed_bytes": 120,
+      "memory_reduction_%": 72.73,
+      "graph_nodes": 6,
+      "graph_edges": 5
+    }
+  ]
+}
